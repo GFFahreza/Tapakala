@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330870942254",
+    "project_id": "tapakala-database",
+    "storage_bucket": "tapakala-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330870942254:android:ed2aedd333c73941f30dbf",
+        "android_client_info": {
+          "package_name": "com.tapakala.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmfjfJ164spXbB-6KfMin_VdmTQoJpI2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.Tapakala" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- background -->
+        <item name="android:colorBackground">@color/dark_bg</item>
+        <item name="colorSurface">@color/dark_surface</item>
+
+        <!-- primary accent -->
+        <item name="colorPrimary">@color/accent_navy</item>
+        <item name="colorPrimaryContainer">@color/accent_red</item>
+
+        <!-- text -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+    </style>
+
+
+</resources>
